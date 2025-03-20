@@ -60,6 +60,64 @@ MVP: ❌
 
 # Epic 2: Forum für Wissensaustausch und Gruppenfindung
 
+**Ziel:** Forum-artige Plattform, in der Beiträge (Posts) erstellt, kommentiert und gefiltert werden können.
+
+MVP: ✅
+
+## User Story 2.1
+
+**Als** Student möchte ich einen Beitrag im Forum erstellen können,  
+**damit** ich Fragen stellen oder nach Mitstudierenden suchen kann.
+
+**Akzeptanzkriterien:**
+- Beitrag mit Titel, Beschreibung, Modul und optionalen Tags erstellen.
+- Beitrag wird im Feed-View für alle Nutzer sichtbar.
+- Beiträge können nach Erstellung bearbeitet oder gelöscht werden.
+
+MVP: ✅
+
+## User Story 2.2
+
+**Als** Student möchte ich auf Forum-Beiträge antworten können,  
+**damit** ich anderen helfen oder mich an Diskussionen beteiligen kann.
+
+**Akzeptanzkriterien:**
+- Antworten werden im Post-Detail-View unterhalb des Beitrags angezeigt.
+- Im Feed-View wird die Anzahl der Antworten als Zahl dargestellt.
+- Antworten können editiert und gelöscht werden.
+
+MVP: ✅
+
+## User Story 2.3
+
+**Als** Student möchte ich Beiträge nach Modul oder Thema filtern können,  
+**damit** ich relevante Diskussionen schneller finde.
+
+**Akzeptanzkriterien:**
+- Filter im Feed-View verfügbar:
+    - Modul-Filter
+    - Tags-Filter
+    - Textsuche (Keyword/“contains string”)
+    - Zeitraum-Filter (heute, letzte Woche, benutzerdefiniert)
+- Nach Auswahl der Filter erscheint ein „Filter anwenden“-Button, um die Ansicht zu aktualisieren.
+
+MVP: ✅
+
+## User Story 2.4
+
+**Als Student möchte ich Beiträge und Kommentare mit Upvote oder Downvote bewerten können,
+**damit** gute und interessante Beiträge höher im Feed erscheinen oder hilfreiche Kommentare besser sichtbar sind.
+
+**Akzeptanzkriterien:**
+- Jeder Beitrag und Kommentar verfügt über Upvote- und Downvote-Buttons.
+- Ein Benutzer kann pro Beitrag oder Kommentar genau eine Stimme abgeben (Upvote oder Downvote).
+- Eine bereits abgegebene Stimme kann rückgängig gemacht oder geändert werden.
+- Die aktuelle Gesamtbewertung (Score = Upvotes - Downvotes) wird sichtbar angezeigt.
+- Beiträge oder Kommentare mit höherem Score werden im Feed höher priorisiert (z.B. Sortierung nach Relevanz).
+- Die Stimmen sind anonym, d.h. es wird nicht angezeigt, wer welche Stimme gegeben hat
+
+MVP: ❌
+
 # Epic 3: Kalender- und Terminverwaltung
 
 # Epic 4: Gruppenmanagement
