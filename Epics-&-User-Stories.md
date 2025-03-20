@@ -120,13 +120,177 @@ MVP: ❌
 
 # Epic 3: Kalender- und Terminverwaltung
 
+**Ziel:** Übersichtliche Planung und Organisation von Terminen für Einzelpersonen und Gruppen.
+
+## User Story 3.1 
+
+**Als** Gruppenmitglied möchte ich den Gruppenkalender einsehen,  
+**damit** ich über bevorstehende Treffen informiert bin.
+
+**Akzeptanzkriterien:**
+- Gemeinsame Gruppentermine werden im Gruppenkalender angezeigt.
+- Nur Gruppenmitglieder haben Zugriff auf den Gruppenkalender.
+- Termine enthalten Details wie Titel, Ort, Zeit, Beschreibung.
+
+## User Story 3.2
+
+**Als** Student möchte ich eigene Termine in meinem persönlichen Kalender verwalten,  
+**damit** ich private Termine unabhängig von Gruppen sehen kann.
+
+**Akzeptanzkriterien:**
+- Nutzer können eigene Termine erstellen, bearbeiten und löschen.
+- Termine erscheinen nur im persönlichen Kalender des Nutzers.
+
+## User Story 3.3
+
+**Als** Gruppenmitglied möchte ich Erinnerungen für anstehende Termine erhalten,  
+**damit** ich rechtzeitig zu Gruppenmeetings erscheine.
+
+**Akzeptanzkriterien:**
+- Erinnerungen erscheinen als In-App-Benachrichtigung und (optional) per E-Mail.
+- Erinnerungszeiten sind individuell konfigurierbar (z.B. 15 Minuten vorher).
+
+## User Story 3.4
+
+**Als** Student möchte ich neue Ereignisse verfassen können,  
+**damit** ich sie in meinem Kalender sehe und daran erinnert werde.
+
+**Akzeptanzkriterien:**
+- Neues Ereignis im persönlichen oder Gruppenkalender erstellen.
+- Titel, Ort, Zeit, Beschreibung und Teilnehmer hinzufügen möglich.
+
+## User Story 3.5
+
+**Als** Benutzer möchte ich die Kalenderansicht (persönlich und Gruppe) zwischen Wochen- und Monatsansicht wechseln,  
+**damit** ich den für mich besten Überblick habe.
+
+**Akzeptanzkriterien:**
+- Umschalten zwischen Wochen- und Monatsansicht möglich.
+- Ansichten zeigen alle relevanten Termine an.
+
 # Epic 4: Gruppenmanagement
+
+**Ziel:** Studierende können Lerngruppen finden, erstellen und verwalten.
+
+## User Story 4.1
+
+**Als** Student möchte ich eine Lerngruppe erstellen können,  
+**damit** ich gezielt mit anderen Studierenden lernen kann.
+
+**Akzeptanzkriterien:**
+- Gruppe erstellen mit Name, Beschreibung, Modulzuweisung und max. Teilnehmerzahl.
+- Gruppenübersicht zeigt öffentliche Gruppen an.
+- Gruppen können als öffentlich oder privat markiert werden (optional).
+
+## User Story 4.2
+
+**Als** Student möchte ich bestehenden Lerngruppen beitreten oder sie verlassen können,  
+**damit** ich mich flexibel organisieren kann.
+
+**Akzeptanzkriterien:**
+- Offene Gruppen ermöglichen direkten Beitritt.
+- Geschlossene Gruppen müssen eine Anfrage genehmigen.
+- Gruppenmitglieder können die Gruppe jederzeit verlassen.
+
+## User Story 4.3
+
+**Als** Gruppenleiter möchte ich Mitglieder verwalten können,  
+**damit** ich Kontrolle über die Teilnehmer habe.
+
+**Akzeptanzkriterien:**
+- Gruppenleiter können Mitglieder entfernen.
+- Gruppenleiter können Anfragen genehmigen oder ablehnen (optional).
 
 # Epic 5: Chat- und Nachrichtensystem
 
+**Ziel:** Direkte Kommunikation innerhalb der Plattform.
+
+## User Story 5.1
+
+**Als** Gruppenmitglied möchte ich im Gruppenchat Nachrichten senden,  
+**damit** ich mich mit meiner Gruppe austauschen kann.
+
+**Akzeptanzkriterien:**
+- Echtzeit-Kommunikation im Gruppenchat.
+- Nachrichten werden chronologisch dargestellt.
+
+## User Story 5.2
+
+**Als** Student möchte ich private Nachrichten an andere Studierende senden,  
+**damit** ich direkt kommunizieren kann, ohne die Gruppe zu stören.
+
+**Akzeptanzkriterien:**
+- 1:1 Chat verfügbar.
+- Nachrichten-Status: gesendet/gelesen.
+- Anhänge senden.
+
 # Epic 6: Externe Benachrichtigung
+
+**Ziel:** Nutzer werden ausserhalb der Plattform über Aktivitäten und Ereignisse informiert.
+
+## User Story 6.1
+
+**Als** Gruppenmitglied möchte ich per E-Mail benachrichtigt werden,  
+**wenn** ein neuer Termin erstellt oder geändert wurde,  
+**damit** ich immer informiert bin.
+
+**Akzeptanzkriterien:**
+
+- E-Mail-Benachrichtigungen sind konfigurierbar.
+- Inhalt enthält relevante Infos (z.B. Datum, Uhrzeit, Betreff).
+
+## User Story 6.2
+
+**Als** Student möchte ich Push-Benachrichtigungen auf mein Smartphone erhalten,  
+**damit** ich auch unterwegs keine wichtigen Infos verpasse.
+
+**Akzeptanzkriterien:**
+- Nur bei mobiler App verfügbar.
+- Aktivierung/Deaktivierung der Push-Benachrichtigungen durch den User.
 
 # Epic 7: Raumreservierungssystem
 
+**Ziel:** Vereinfachte und direkte Buchung von Lernräumen an der ZHAW
+
+## User Story 7.1
+
+**Als** Student möchte ich sehen, welche Räume verfügbar oder besetzt sind,  
+**damit** ich meinen Lernort flexibel wählen kann.
+
+**Akzeptanzkriterien:**
+- Verfügbare Räume werden in einer Liste oder Karte angezeigt.
+- Statusanzeige: verfügbar / belegt.
+- Filter nach Standort, Kapazität und Ausstattung.
+
+## User Story 7.2
+
+**Als** Gruppenleiter möchte ich einen Raum an der ZHAW reservieren,  
+**damit** wir einen fixen Ort für unser Treffen haben.
+
+**Akzeptanzkriterien:**
+- Reservierungsprozess mit Datum, Uhrzeit, Raumwahl.
+- Bestätigung und Integration in Gruppenkalender.
+- Stornierung der Reservierung möglich.
+
 # Epic 8: Konfigurierbarkeit der Plattform
 
+**Ziel:** Kleine Organisationen oder Schulen können die Plattform für sich einrichten und konfigurieren.
+
+## User Story 8.1
+
+**Als** Administrator einer anderen Hochschule möchte ich die Plattform konfigurieren können,  
+**damit** sie auf meine Organisation angepasst ist.
+
+**Akzeptanzkriterien:**
+- Möglichkeit, eigene Authentifizierungsdienste zu integrieren.
+- Konfiguration von Farben, Logos und Branding über Admin-Panel.
+- Benutzer- und Rollenkonfiguration über eine intuitive Oberfläche.
+
+## User Story 8.2
+
+**Als** Admin möchte ich Benutzer und Rollen verwalten können,  
+**damit** ich Zugriff und Berechtigungen zentral steuern kann.
+
+**Akzeptanzkriterien:**
+- Benutzerverwaltung: Erstellen, Bearbeiten, Deaktivieren von Accounts.
+- Rollen und Rechte zuweisbar (Admin, Moderator, Nutzer).
