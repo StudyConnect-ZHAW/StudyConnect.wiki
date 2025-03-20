@@ -105,7 +105,7 @@ MVP: ✅
 
 ## User Story 2.4
 
-**Als Student möchte ich Beiträge und Kommentare mit Upvote oder Downvote bewerten können,
+**Als** Student möchte ich Beiträge und Kommentare mit Upvote oder Downvote bewerten können,  
 **damit** gute und interessante Beiträge höher im Feed erscheinen oder hilfreiche Kommentare besser sichtbar sind.
 
 **Akzeptanzkriterien:**
