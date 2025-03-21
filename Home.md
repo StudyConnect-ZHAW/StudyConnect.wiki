@@ -1,3 +1,3 @@
-Welcome to the StudyConnect wiki!
+Willkommen im StudyConnect Projekt-Wiki!
 
-[Epics & User Stories](Epics-&-User-Stories)
+Dieses Wiki dient als zentraler Einstiegspunkt für alle Teammitglieder, Dozierende und Projektbeteiligte, die sich über das Projekt informieren oder aktiv daran mitarbeiten.
