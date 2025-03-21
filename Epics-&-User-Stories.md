@@ -122,6 +122,8 @@ MVP: ❌
 
 **Ziel:** Übersichtliche Planung und Organisation von Terminen für Einzelpersonen und Gruppen.
 
+MVP: ✅
+
 ## User Story 3.1 
 
 **Als** Gruppenmitglied möchte ich den Gruppenkalender einsehen,  
@@ -132,6 +134,8 @@ MVP: ❌
 - Nur Gruppenmitglieder haben Zugriff auf den Gruppenkalender.
 - Termine enthalten Details wie Titel, Ort, Zeit, Beschreibung.
 
+MVP: ✅
+
 ## User Story 3.2
 
 **Als** Student möchte ich eigene Termine in meinem persönlichen Kalender verwalten,  
@@ -141,14 +145,18 @@ MVP: ❌
 - Nutzer können eigene Termine erstellen, bearbeiten und löschen.
 - Termine erscheinen nur im persönlichen Kalender des Nutzers.
 
+MVP: ✅
+
 ## User Story 3.3
 
 **Als** Gruppenmitglied möchte ich Erinnerungen für anstehende Termine erhalten,  
 **damit** ich rechtzeitig zu Gruppenmeetings erscheine.
 
 **Akzeptanzkriterien:**
-- Erinnerungen erscheinen als In-App-Benachrichtigung und (optional) per E-Mail.
+- Erinnerungen erscheinen als Benachrichtigung auf der Plattform selbst.
 - Erinnerungszeiten sind individuell konfigurierbar (z.B. 15 Minuten vorher).
+
+MVP: ✅
 
 ## User Story 3.4
 
@@ -159,6 +167,8 @@ MVP: ❌
 - Neues Ereignis im persönlichen oder Gruppenkalender erstellen.
 - Titel, Ort, Zeit, Beschreibung und Teilnehmer hinzufügen möglich.
 
+MVP: ✅
+
 ## User Story 3.5
 
 **Als** Benutzer möchte ich die Kalenderansicht (persönlich und Gruppe) zwischen Wochen- und Monatsansicht wechseln,  
@@ -168,9 +178,13 @@ MVP: ❌
 - Umschalten zwischen Wochen- und Monatsansicht möglich.
 - Ansichten zeigen alle relevanten Termine an.
 
+MVP: ✅
+
 # Epic 4: Gruppenmanagement
 
 **Ziel:** Studierende können Lerngruppen finden, erstellen und verwalten.
+
+MVP: ✅
 
 ## User Story 4.1
 
@@ -182,6 +196,8 @@ MVP: ❌
 - Gruppenübersicht zeigt öffentliche Gruppen an.
 - Gruppen können als öffentlich oder privat markiert werden (optional).
 
+MVP: ✅
+
 ## User Story 4.2
 
 **Als** Student möchte ich bestehenden Lerngruppen beitreten oder sie verlassen können,  
@@ -192,6 +208,8 @@ MVP: ❌
 - Geschlossene Gruppen müssen eine Anfrage genehmigen.
 - Gruppenmitglieder können die Gruppe jederzeit verlassen.
 
+MVP: ✅
+
 ## User Story 4.3
 
 **Als** Gruppenleiter möchte ich Mitglieder verwalten können,  
@@ -201,9 +219,13 @@ MVP: ❌
 - Gruppenleiter können Mitglieder entfernen.
 - Gruppenleiter können Anfragen genehmigen oder ablehnen (optional).
 
+MVP: ✅
+
 # Epic 5: Chat- und Nachrichtensystem
 
 **Ziel:** Direkte Kommunikation innerhalb der Plattform.
+
+MVP: ❌
 
 ## User Story 5.1
 
@@ -213,6 +235,8 @@ MVP: ❌
 **Akzeptanzkriterien:**
 - Echtzeit-Kommunikation im Gruppenchat.
 - Nachrichten werden chronologisch dargestellt.
+
+MVP: ❌
 
 ## User Story 5.2
 
@@ -224,9 +248,13 @@ MVP: ❌
 - Nachrichten-Status: gesendet/gelesen.
 - Anhänge senden.
 
+MVP: ❌
+
 # Epic 6: Externe Benachrichtigung
 
 **Ziel:** Nutzer werden ausserhalb der Plattform über Aktivitäten und Ereignisse informiert.
+
+MVP: ❌
 
 ## User Story 6.1
 
@@ -239,6 +267,8 @@ MVP: ❌
 - E-Mail-Benachrichtigungen sind konfigurierbar.
 - Inhalt enthält relevante Infos (z.B. Datum, Uhrzeit, Betreff).
 
+MVP: ❌
+
 ## User Story 6.2
 
 **Als** Student möchte ich Push-Benachrichtigungen auf mein Smartphone erhalten,  
@@ -248,9 +278,13 @@ MVP: ❌
 - Nur bei mobiler App verfügbar.
 - Aktivierung/Deaktivierung der Push-Benachrichtigungen durch den User.
 
+MVP: ❌
+
 # Epic 7: Raumreservierungssystem
 
 **Ziel:** Vereinfachte und direkte Buchung von Lernräumen an der ZHAW
+
+MVP: ❌
 
 ## User Story 7.1
 
@@ -262,6 +296,8 @@ MVP: ❌
 - Statusanzeige: verfügbar / belegt.
 - Filter nach Standort, Kapazität und Ausstattung.
 
+MVP: ❌
+
 ## User Story 7.2
 
 **Als** Gruppenleiter möchte ich einen Raum an der ZHAW reservieren,  
@@ -272,9 +308,13 @@ MVP: ❌
 - Bestätigung und Integration in Gruppenkalender.
 - Stornierung der Reservierung möglich.
 
+MVP: ❌
+
 # Epic 8: Konfigurierbarkeit der Plattform
 
 **Ziel:** Kleine Organisationen oder Schulen können die Plattform für sich einrichten und konfigurieren.
+
+MVP: ❌
 
 ## User Story 8.1
 
@@ -286,6 +326,8 @@ MVP: ❌
 - Konfiguration von Farben, Logos und Branding über Admin-Panel.
 - Benutzer- und Rollenkonfiguration über eine intuitive Oberfläche.
 
+MVP: ❌
+
 ## User Story 8.2
 
 **Als** Admin möchte ich Benutzer und Rollen verwalten können,  
@@ -294,3 +336,5 @@ MVP: ❌
 **Akzeptanzkriterien:**
 - Benutzerverwaltung: Erstellen, Bearbeiten, Deaktivieren von Accounts.
 - Rollen und Rechte zuweisbar (Admin, Moderator, Nutzer).
+
+MVP: ❌
