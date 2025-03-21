@@ -1,3 +1,6 @@
+Diese Seite dokumentiert die Epics und User Stories von StudyConnect, die als Grundlage für die Anforderungsanalyse und Umsetzung dienen.
+Sie beschreiben die funktionalen Anforderungen aus Sicht der Benutzer und helfen dem Team, die Entwicklung zielgerichtet und nutzerzentriert zu planen.
+
 # Epic 1: Kontoverwaltung
 
 **Ziel:** Sichere Registrierung und Anmeldung für Studierende der ZHAW sowie Verwaltung der Benutzerprofile.
