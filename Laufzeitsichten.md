@@ -18,8 +18,7 @@ User-Endpunkte sind definiert, um Benutzer zu erstellen, Informationen über sie
 ![delete user](https://github.com/StudyConnect-ZHAW/StudyConnect/blob/833b28747508e1b32231e218f9c7c7f2c3d5eead/image/systemdiagram_sequenzdiagram/delete_user.svg)
 
 ## Group Endpoint
-![groupsAPI](https://github.com/user-attachments/assets/f78f674d-589f-47d5-a2e3-125f7887609d)
-
+![](https://github.com/StudyConnect-ZHAW/StudyConnect/blob/main/image/systemdiagram_sequenzdiagram/groupsAPI.svg)
 
 ## Forum Endpoint
 
