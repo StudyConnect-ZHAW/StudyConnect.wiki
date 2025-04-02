@@ -6,3 +6,9 @@ In diesem Abschnitt befinden sich die Mockups der StudyConnect-Plattform, sowohl
 Die Mockups visualisieren das Design und dienen als Grundlage für die Frontend-Entwicklung sowie zur Veranschaulichung der User Stories.
 
 Für das folgende Mockup wurde Figma verwendet: [Figma-Link](https://www.figma.com/design/lHtDkbFR0NadBsQEX1TUqG/StudyConnect_Concept)
+
+# Datenbankschema
+
+![Database drawio](https://github.com/user-attachments/assets/7e009db2-7461-4569-936b-dd335c52d2d6)
+
+
