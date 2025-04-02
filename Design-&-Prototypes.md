@@ -9,6 +9,5 @@ Für das folgende Mockup wurde Figma verwendet: [Figma-Link](https://www.figma.c
 
 # Datenbankschema
 
-![Database drawio](https://github.com/user-attachments/assets/7e009db2-7461-4569-936b-dd335c52d2d6)
-
+![Database drawio](https://github.com/user-attachments/assets/da1d5ab9-b031-425f-98b5-5be0a8f46f64)
 
