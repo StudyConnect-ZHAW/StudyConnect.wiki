@@ -69,11 +69,11 @@ MVP: ✅
 
 ## User Story 2.1
 
-**Als** Student möchte ich einen Beitrag im Forum erstellen können,  
+**Als** Student möchte ich einen Beitrag (Post) im Forum erstellen können,  
 **damit** ich Fragen stellen oder nach Mitstudierenden suchen kann.
 
 **Akzeptanzkriterien:**
-- Beitrag mit Titel, Beschreibung, Modul und optionalen Tags erstellen.
+- Beitrag mit Titel, Beschreibung, zugehöriges Modul und optionalen Tags erstellen.
 - Beitrag wird im Feed-View für alle Nutzer sichtbar.
 - Beiträge können nach Erstellung bearbeitet oder gelöscht werden.
 
