@@ -21,6 +21,7 @@ User-Endpunkte sind definiert, um Benutzer zu erstellen, Informationen über sie
 ![](https://github.com/StudyConnect-ZHAW/StudyConnect/blob/main/image/systemdiagram_sequenzdiagram/groupsAPI.svg)
 
 ## Forum Endpoint
+![Forum endpoints](https://github.com/user-attachments/assets/4294cdac-6102-4511-b374-80ea959b4441)
 
 
 
