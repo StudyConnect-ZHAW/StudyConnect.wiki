@@ -32,7 +32,7 @@ MVP: ✅
   - Nutzername muss einzigartig sein.
   - Passwort muss gewisse Sicherheitsrichtlinien erfüllen.
 
-MVP: ✅
+MVP: ❌
 
 ## User Story 1.3
 
