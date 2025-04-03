@@ -119,7 +119,7 @@ MVP: ✅
 - Beiträge oder Kommentare mit höherem Score werden im Feed höher priorisiert (z.B. Sortierung nach Relevanz).
 - Die Stimmen sind anonym, d.h. es wird nicht angezeigt, wer welche Stimme gegeben hat
 
-MVP: ❌
+MVP: ✅
 
 # Epic 3: Kalender- und Terminverwaltung
 
