@@ -108,14 +108,14 @@ MVP: ✅
 
 ## User Story 2.4
 
-**Als** Student möchte ich Beiträge und Kommentare mit Upvote oder Downvote bewerten können,  
+**Als** Student möchte ich Beiträge und Kommentare mit einem Upvote bewerten können,  
 **damit** gute und interessante Beiträge höher im Feed erscheinen oder hilfreiche Kommentare besser sichtbar sind.
 
 **Akzeptanzkriterien:**
-- Jeder Beitrag und Kommentar verfügt über Upvote- und Downvote-Buttons.
-- Ein Benutzer kann pro Beitrag oder Kommentar genau eine Stimme abgeben (Upvote oder Downvote).
+- Jeder Beitrag und Kommentar verfügt über Upvote-Buttons.
+- Ein Benutzer kann pro Beitrag oder Kommentar genau eine Stimme abgeben.
 - Eine bereits abgegebene Stimme kann rückgängig gemacht oder geändert werden.
-- Die aktuelle Gesamtbewertung (Score = Upvotes - Downvotes) wird sichtbar angezeigt.
+- Die aktuelle Gesamtbewertung wird sichtbar angezeigt.
 - Beiträge oder Kommentare mit höherem Score werden im Feed höher priorisiert (z.B. Sortierung nach Relevanz).
 - Die Stimmen sind anonym, d.h. es wird nicht angezeigt, wer welche Stimme gegeben hat
 
