@@ -1,6 +1,6 @@
 # Definition of Done
 
-The Definition of Done is a shared quality standard used by the team to determine whether a user story or task is truly complete.
+The Definition of Done is a shared quality standard used by the team to determine whether a user story or task is truly complete. It must be defined by the Scrum team while involving the product owner before every sprint and adapted sprint by sprint.
 
 ## Checklist
 
