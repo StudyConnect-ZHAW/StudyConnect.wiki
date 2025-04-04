@@ -1,3 +1,9 @@
+# Scrum Calendar
+
+As of 04.04.2025
+
+![Calendar](https://github.com/StudyConnect-ZHAW/StudyConnect/blob/90fe867e9405d36dcac9f5c8f8e67497e05b1631/image/Sprint%20Schedule.png)
+
 # Definition of Done
 
 The Definition of Done is a shared quality standard used by the team to determine whether a user story or task is truly complete. It must be defined by the Scrum team while involving the product owner before every sprint and adapted sprint by sprint.
