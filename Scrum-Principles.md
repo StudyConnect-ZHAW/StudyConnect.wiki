@@ -5,12 +5,17 @@ The Definition of Done is a shared quality standard used by the team to determin
 ## Checklist
 
 - All acceptance criteria are fulfilled
+- All code has been properly tested
+- All tests pass successfully
+- Meets coding standards
+- Code has been properly documented with comments
+- Code has been reviewed for clarity, readability, and maintainability by at least two people
+- Refactoring is done (if needed)
+- Documentation (README/API/UX/ARC42) updated
+- Linked issue is closed or updated
+- Deployed to DEV environment
+
+### Backend
 - Unit tests written and passing (85%+ coverage)
 - Negative test cases included
-- Code reviewed by at least two people or pair programmed
-- Meets coding standards
 - Integrated into CI/CD
-- Refactored if needed
-- UAT and non-functional tests pass
-- Documentation (README/API/UX) updated
-- Deployed to DEV environment
