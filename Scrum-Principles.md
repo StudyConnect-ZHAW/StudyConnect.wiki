@@ -8,6 +8,8 @@ As of 04.04.2025
 
 The Definition of Done is a shared quality standard used by the team to determine whether a user story or task is truly complete. It must be defined by the Scrum team while involving the product owner before every sprint and adapted sprint by sprint.
 
+This Definition of Done checklist is defined as a PR template in both the frontend and backend repositories, ensuring it is reviewed and verified with every pull request.
+
 ## Checklist
 
 - All acceptance criteria are fulfilled
