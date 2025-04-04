@@ -19,3 +19,6 @@ The Definition of Done is a shared quality standard used by the team to determin
 - Unit tests written and passing (85%+ coverage)
 - Negative test cases included
 - Integrated into CI/CD
+
+## Frontend
+- Manual Testing was done by Developer and Reviewer
