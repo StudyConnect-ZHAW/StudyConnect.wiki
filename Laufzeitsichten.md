@@ -20,7 +20,14 @@ User-Endpunkte sind definiert, um Benutzer zu erstellen, Informationen über sie
 ## Group Endpoint
 ![](https://github.com/StudyConnect-ZHAW/StudyConnect/blob/main/image/systemdiagram_sequenzdiagram/groupsAPI.svg)
 
-## Forum Endpoint
+## Post 
+
+### Post erstellen
+![CreatePost](https://github.com/user-attachments/assets/1ef4aa22-d356-4af6-8425-531ade6f3c8d)
+
+### Post Information erhalten
+![getPost](https://github.com/user-attachments/assets/80e9be68-ebe7-47cf-b50c-134118e4dabb)
+
 
 
 
