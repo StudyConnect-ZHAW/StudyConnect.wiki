@@ -23,24 +23,33 @@ User-Endpunkte sind definiert, um Benutzer zu erstellen, Informationen über sie
 ## Post Endpoint
 
 ### Post erstellen
-![CreatePost](https://github.com/user-attachments/assets/1ef4aa22-d356-4af6-8425-531ade6f3c8d)
+![add post](https://github.com/StudyConnect-ZHAW/StudyConnect/blob/main/image/systemdiagram_sequenzdiagram/AddPost.svg)
 
 ### Post Information erhalten
-![getPost](https://github.com/user-attachments/assets/80e9be68-ebe7-47cf-b50c-134118e4dabb)
+![get post](https://github.com/StudyConnect-ZHAW/StudyConnect/blob/main/image/systemdiagram_sequenzdiagram/GetPost.svg)
 
 ### Post modifizieren
-![UpdatePost](https://github.com/user-attachments/assets/50fba41f-1d04-457b-bc3b-8024867a8ca6)
+![update post](https://github.com/StudyConnect-ZHAW/StudyConnect/blob/main/image/systemdiagram_sequenzdiagram/UpdatePost.svg)
 
 ### Post löschen
-![DeletePost](https://github.com/user-attachments/assets/6660a53e-8912-43a2-b6de-60e57785b389)
+![delete Post](https://github.com/StudyConnect-ZHAW/StudyConnect/blob/main/image/systemdiagram_sequenzdiagram/DeletePost.svg)
 
 ## Comment Endpoint
 
 ### Comment erstellen
-![CreateComment](https://github.com/user-attachments/assets/af9aa5e2-c73c-48df-8b38-fcb8531c163a)
+![add comment](https://github.com/StudyConnect-ZHAW/StudyConnect/blob/main/image/systemdiagram_sequenzdiagram/CreateComment.svg)
 
 ### Alle Comments eines Posts erhalten
-![GetAllComments](https://github.com/user-attachments/assets/787f2f81-38c8-4310-9efc-e085b15b6b4e)
+![get all comments](https://github.com/StudyConnect-ZHAW/StudyConnect/blob/main/image/systemdiagram_sequenzdiagram/GetAllComments.svg)
+
+### comment erhalten
+![get comment](https://github.com/StudyConnect-ZHAW/StudyConnect/blob/main/image/systemdiagram_sequenzdiagram/GetCommentByID.svg)
+
+### Comment modifizieren
+![update comment](https://github.com/StudyConnect-ZHAW/StudyConnect/blob/main/image/systemdiagram_sequenzdiagram/UpdateComment.svg)
+
+### Comment löschen
+![delete comment](https://github.com/StudyConnect-ZHAW/StudyConnect/blob/main/image/systemdiagram_sequenzdiagram/DeleteComment.svg)
 
 
 
