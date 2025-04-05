@@ -36,6 +36,12 @@ User-Endpunkte sind definiert, um Benutzer zu erstellen, Informationen über sie
 
 ## Comment Endpoint
 
+### Comment erstellen
+![CreateComment](https://github.com/user-attachments/assets/e80014b6-d37e-45f5-9346-b62aeee85fbf)
+
+### Alle Comments eines Posts erhalten
+![GetAllComments](https://github.com/user-attachments/assets/787f2f81-38c8-4310-9efc-e085b15b6b4e)
+
 
 
 
