@@ -25,12 +25,13 @@ This Definition of Done checklist is defined as a PR template in both the fronte
 - Related issue is properly Linked (Resolves #IssueNumber)
 - PR Tags & Project Information is filled out
 
-### Backend
+### Backend PR-Opening specific
 - Unit tests written and passing (80%+ coverage)
 - Negative test cases included
+- API changes are properly communicated to frontend team & documented
 
-## Frontend
-- Manual Testing was done by Developer and Reviewer
+## Frontend PR-Opening specific
+- Manual Testing was done
 
 ## Checklist for PR reviewer
 - Is the new Code valid and properly documented?
