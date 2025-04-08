@@ -24,9 +24,9 @@ This Definition of Done checklist is defined as a PR template in both the fronte
 - Deployed to DEV environment
 
 ### Backend
-- Unit tests written and passing (85%+ coverage)
+- Unit tests written and passing (80%+ coverage)
 - Negative test cases included
-- Integrated into CI/CD
+- Build Process up to date and working
 
 ## Frontend
 - Manual Testing was done by Developer and Reviewer
