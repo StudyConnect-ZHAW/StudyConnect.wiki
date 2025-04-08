@@ -8,7 +8,7 @@ Die Mockups visualisieren das Design und dienen als Grundlage für die Frontend-
 Für das folgende Mockup wurde Figma verwendet: [Figma-Link](https://www.figma.com/design/lHtDkbFR0NadBsQEX1TUqG/StudyConnect_Concept)
 
 # Datenbankschema
-![Database drawio](https://github.com/StudyConnect-ZHAW/StudyConnect/blob/4ada75d9c871ea10649cb0e67d80e3dde0d37e96/image/database/database.svg)
+![Database drawio](https://github.com/StudyConnect-ZHAW/StudyConnect/blob/aad151751e36f98e2d66f20d91a05b20969fb089/image/database/database.svg)
 
 $$_{\text{Datenfelder markiert mit (*) sind Fremdschlüssel.}}$$
 
