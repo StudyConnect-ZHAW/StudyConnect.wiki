@@ -10,23 +10,33 @@ The Definition of Done is a shared quality standard used by the team to determin
 
 This Definition of Done checklist is defined as a PR template in both the frontend and backend repositories, ensuring it is reviewed and verified with every pull request.
 
-## Checklist
+## Checklist on PR-Opening
 
-- All acceptance criteria are fulfilled
-- All code has been properly tested
-- All tests pass successfully
-- Meets coding standards
-- Code has been properly documented with comments
-- Code has been reviewed for clarity, readability, and maintainability by at least two people
+- All related issue acceptance criteria are fulfilled
+- New code has been sufficiently tested
+- All old and new tests pass successfully
+- Build Process up to date and working
+- Coding standards are followed
+- Code has been sufficiently documented with comments
+- Code has been reviewed for clarity, readability, and maintainability
 - Refactoring is done (if needed)
-- Documentation (README/API/UX/ARC42) updated
-- Linked issue is closed or updated
-- Deployed to DEV environment
+- Related Documentation (README/API/UX/ARC42) updated
+- Related non-linked issues are updated
+- Related issue is properly Linked (Resolves #IssueNumber)
+- PR Tags & Project Information is filled out
 
 ### Backend
 - Unit tests written and passing (80%+ coverage)
 - Negative test cases included
-- Build Process up to date and working
 
 ## Frontend
 - Manual Testing was done by Developer and Reviewer
+
+## Checklist for PR reviewer
+- Is the new Code valid and properly documented?
+- Are there valid tests for the new code?
+- Does the app build & run?
+- Does the Docker Container still build? (docker-compose)
+- Do all Test cases pass successfully?
+- Are there no major SonarQube / SonarLint warnings?
+- Manual Testing was done?
