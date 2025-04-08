@@ -30,7 +30,7 @@ This Definition of Done checklist is defined as a PR template in both the fronte
 - Negative test cases included
 - API changes are properly communicated to frontend team & documented
 
-## Frontend PR-Opening specific
+### Frontend PR-Opening specific
 - Manual Testing was done
 
 ## Checklist for PR reviewer
