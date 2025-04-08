@@ -26,7 +26,7 @@ This Definition of Done checklist is defined as a PR template in both the fronte
 - PR Tags & Project Information is filled out
 
 ### Backend PR-Opening specific
-- Tests written and passing (80%+ coverage)
+- 80%+ test coverage of new code
 - Negative test cases included
 - API changes are properly communicated to frontend team & documented
 
