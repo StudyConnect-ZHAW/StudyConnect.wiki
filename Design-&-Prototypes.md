@@ -8,6 +8,6 @@ Die Mockups visualisieren das Design und dienen als Grundlage für die Frontend-
 Für das folgende Mockup wurde Figma verwendet: [Figma-Link](https://www.figma.com/design/lHtDkbFR0NadBsQEX1TUqG/StudyConnect_Concept)
 
 # Datenbankschema
-![Database drawio](https://github.com/StudyConnect-ZHAW/StudyConnect/blob/3a517b19d53336a7f79cdffce74308c44fbb3ed9/image/database/database.svg)
+![Database drawio](https://github.com/StudyConnect-ZHAW/StudyConnect/blob/cc006f358d805e89b7ff407612f531809a08b0c0/image/database/database.svg)
 
 
