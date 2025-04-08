@@ -9,6 +9,6 @@ Für das folgende Mockup wurde Figma verwendet: [Figma-Link](https://www.figma.c
 
 # Datenbankschema
 ![Database drawio](https://github.com/StudyConnect-ZHAW/StudyConnect/blob/4ada75d9c871ea10649cb0e67d80e3dde0d37e96/image/database/database.svg)
-Datenfelder markiert mit (*) sind Fremdschlüssel.
+$_{Datenfelder markiert mit (*) sind Fremdschlüssel.}$
 
 
